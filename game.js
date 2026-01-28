@@ -195,7 +195,7 @@ function callEnding() {
   show(
 `\t"Do you need something?" you yell. 
 They beckon you forward. They don't look injured, so you don't move.
-\t"I'm going inside. Get off my property or I'll come back out with a rifle" you tell them.
+\t"I'm going inside. Get off my property or I'll come back out with a rifle," you tell them.
 \tThe person begins striding forward, and you go to the door and pull at it, but the snow has filled back in, blocking it shut. The last thing you feel is a blade in your back.
 SO CLOSE YET SO FAR ENDING`,
 [
